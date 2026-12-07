@@ -1,9 +1,3 @@
-// ============================================================
-//  NUSANTARA TOUR & TRAVEL  (UAS Struktur Data - Versi B)
-//  Aplikasi terminal untuk paket wisata, itinerary, dan rute.
-//
-//  Kompilasi:  g++ -std=c++17 main.cpp -o nusantara
-// ============================================================
 #include <iostream>
 #include <vector>
 #include "src/Util.h"
