@@ -231,7 +231,20 @@ void menuShortestPath() {
     }
 }
 
-
+//  7. MST 
+void menuMST() {
+    cout << "\n=== JALUR SHUTTLE BUS WISATA (Minimum Spanning Tree - Kruskal) ===\n";
+    int total;
+    vector<EdgeMST> mst = peta.kruskal(total);
+    cout << left << setw(8) << "No" << setw(16) << "Jalur" << "Jarak (km)\n";
+    garis('-', 40);
+    int no = 1;
+    for (const EdgeMST &e : mst)
+        cout << left << setw(8) << no++ << setw(16) << (to_string(e.u) + " - " + to_string(e.v)) << e.w << "\n";
+    garis('-', 40);
+    cout << "Jumlah jalur       : " << mst.size() << " (menghubungkan 10 titik)\n";
+    cout << "Total jarak minimum: " << total << " km\n";
+}
 
 // Menu utama 
 int main() {
